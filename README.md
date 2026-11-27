@@ -2,6 +2,8 @@
 
 Interfaz de chat conectada a un modelo de lenguaje real a través de la **API de Groq**, hecha con **Next.js 16 (App Router), React 19, TypeScript y Tailwind CSS**. Toda la comunicación con la API se hace con `fetch` nativo, sin SDK.
 
+**Demo en vivo:** https://chat-interface-real-ai-api-luiscroe.vercel.app
+
 ## Funcionalidades
 
 - Campo de texto y botón de envío (Enter envía, Shift + Enter hace salto de línea).
